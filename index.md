@@ -5,7 +5,7 @@ description: "Stream SoundCloud and Yandex Music plus local files in a minimalis
 ---
 # 🎵 BatPlayer - Your Music, All in One Place
 
-[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip)
+[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip)
 
 BatPlayer is a minimalist music player for Windows. It brings SoundCloud, VK Music, Yandex Music, and Spotify support into one simple desktop app. If you want a straightforward way to listen to music on Windows without a complicated setup, BatPlayer is designed for that everyday use.
 
@@ -13,7 +13,7 @@ BatPlayer is a minimalist music player for Windows. It brings SoundCloud, VK Mus
 
 BatPlayer is made for regular computer users. You do not need programming knowledge, developer tools, or special technical skills. The main step is to reach the BatPlayer download page and get the application for Windows.
 
-Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip) to download the application.
 
 Once the application is downloaded, open it on your Windows computer and use it as your music player. The app is focused on keeping music playback simple: choose a supported service, find your music, and listen.
 
@@ -51,9 +51,9 @@ Because BatPlayer is minimalist, it avoids unnecessary screens and keeps the mai
 
 ## 📥 Download and Setup
 
-[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip)
+[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip)
 
-Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip) to download the application.
 
 After the download finishes, open BatPlayer from the location where your downloads are saved. Use the app to connect to a supported music service, find your music, and begin playback. Keep the BatPlayer project page handy so you can return to it if you need to download the application again or check for updates.
 
@@ -85,7 +85,7 @@ Some music services may ask you to sign in before you can access your library, p
 
 If a service does not load correctly, check your internet connection and make sure# 🎵 BatPlayer - Your Music, All in One Place
 
-[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip)
+[![Download BatPlayer](https://img.shields.io/badge/Download-BatPlayer-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip)
 
 BatPlayer is a minimalist music player for Windows with SoundCloud, VK Music, Yandex Music and Spotify support. It is built for everyday listeners who want a clean desktop music player without a complicated setup. If you want one simple Windows application for supported music services, BatPlayer is designed around that idea.
 
@@ -93,7 +93,7 @@ BatPlayer is a minimalist music player for Windows with SoundCloud, VK Music, Ya
 
 BatPlayer is intended for regular computer users. You do not need programming knowledge or developer tools to get started. The main step is to reach the BatPlayer project page and download the application for Windows.
 
-Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip) to download the application.
 
 After the download is complete, open BatPlayer on your Windows computer and use it as your music player. The app is focused on simple music playback: choose a supported service, find your music, and listen.
 
@@ -132,9 +132,9 @@ Because BatPlayer is minimalist, it avoids unnecessary screens and keeps the mai
 
 ## 📥 Download BatPlayer
 
-[![Get BatPlayer](https://img.shields.io/badge/Get-BatPlayer-2E8B57?style=for-the-badge&labelColor=FFD700&logo=github&logoColor=black)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip)
+[![Get BatPlayer](https://img.shields.io/badge/Get-BatPlayer-2E8B57?style=for-the-badge&labelColor=FFD700&logo=github&logoColor=black)](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip)
 
-Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/assets/images/Application_Arminianism.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Rufusunblessed958/rufusunblessed958.github.io/main/en/v3.1-beta.1.zip) to download the application.
 
 Use the project page as the primary place to get BatPlayer. Keep the page handy if you need to return to it later for the application download. After downloading, open BatPlayer on your Windows computer and use it for supported music playback.
 
